@@ -10,7 +10,9 @@ import {
 import javascriptLogo from "./assets/tech_logo/javascript.png";
 import mysqlLogo from "./assets/tech_logo/mysql.png";
 import mongodbLogo from "./assets/tech_logo/mongodb.png";
+import cLogo from "./assets/tech_logo/c.png";
 import cppLogo from "./assets/tech_logo/cpp.png";
+import javaLogo from "./assets/tech_logo/java.png";
 import pythonLogo from "./assets/tech_logo/python.png";
 import typescriptLogo from "./assets/tech_logo/typescript.png";
 import gitLogo from "./assets/tech_logo/git.png";
@@ -55,11 +57,13 @@ export const SkillsInfo = [
     title: "Languages",
     skills: [
       { name: "Go (Golang)", logo: golangLogo },
+      { name: "C", logo: cLogo },
       { name: "C++", logo: cppLogo },
       { name: "Python", logo: pythonLogo },
       { name: "JavaScript", logo: javascriptLogo },
       { name: "TypeScript", logo: typescriptLogo },
       { name: "SQL" },
+      { name: "Java", logo: javaLogo },
     ],
   },
   {
@@ -107,6 +111,15 @@ export const SkillsInfo = [
       { name: "Observability" },
       { name: "Linux", icon: SiLinux },
       { name: "Git", logo: gitLogo },
+    ],
+  },
+  {
+    title: "AI Tools",
+    skills: [
+      { name: "Claude Code" },
+      { name: "Model Context Protocol (MCP)" },
+      { name: "Prompt Engineering" },
+      { name: "AI-Assisted Development" },
     ],
   },
   {
@@ -243,6 +256,22 @@ export const projects = [
     ],
     tags: ["Go", "Fiber", "MySQL", "Redis", "Docker"],
     github: "https://github.com/Chiraggarg879/url-shortener",
+  },
+  {
+    id: 5,
+    featured: true,
+    title: "Job Tracker",
+    date: "Nov 2026",
+    description:
+      "Polls 250+ company career APIs and job boards and sends new India and remote software engineering roles to Telegram.",
+    highlights: [
+      "Integrates **~30 ATS and job-board sources** (Workday, Greenhouse, Lever, Ashby, SmartRecruiters, Oracle and more) across **255 companies**.",
+      "Fetches every company concurrently through a **bounded goroutine worker pool** (semaphore + WaitGroup) with mutex-guarded results.",
+      "Parses job descriptions for **required years of experience** (\"3+ years\", \"2-4 years\", \"three years\") and filters by title and location; already-seen jobs are remembered so only **new postings** are sent.",
+      "Pure **Go standard library, zero dependencies**; runs as a scheduled twice-daily Telegram digest.",
+    ],
+    tags: ["Go", "Concurrency", "REST APIs", "Telegram Bot API"],
+    github: "https://github.com/Chiraggarg879/job-tracker",
   },
   {
     id: 2,
